@@ -1238,3 +1238,24 @@
 2026-12-01 14:00:42 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-01_1400.csv
 2026-12-01 14:00:42 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-01_1400.csv
 2026-12-01 14:00:42 CST  ==== done, 0 failed ====
+2026-12-01 18:29:04 CST  ==== fallback run for 2026-12-01_1829 (China time) ====
+2026-12-01 18:29:05 CST    ben: cache has 3432 addresses up to block 136754445
+2026-12-01 18:29:06 CST    ben: publicnode eth_getLogs available from block 129952573 (probed 129902573)
+2026-12-01 18:29:06 CST    ben: scanning blocks 136754446-136790276 (8 x 5000-block requests, 8 workers)
+2026-12-01 18:29:07 CST    ben: progress 8/8 chunks, block 136790276/136790276, addresses=3435, logs=13, eta 0 min
+2026-12-01 18:29:07 CST    ben: scanned blocks 136754446-136790276: 13 transfer events, 3 new addresses, 3435 total (0.6s)
+2026-12-01 18:29:11 CST    ben: balances for 3435 addresses in 3.6s via Multicall3 x500
+2026-12-01 18:29:11 CST    ben: holder CSV keeps top 1000 of 3431
+2026-12-01 18:29:11 CST  [ben] OK  1000 rows via BSC RPC log scan -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/tokenholders-0x3030a6d0_2026-12-01_1829.csv
+2026-12-01 18:29:14 CST  [WOULD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/export_token_holders_J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump_1796120954852.csv
+2026-12-01 18:29:18 CST  [GIGACHAD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/export_token_holders_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9_1796120958364.csv
+2026-12-01 18:29:21 CST  [Catecoin] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/export_token_holders_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump_1796120961938.csv
+2026-12-01 18:29:25 CST  [The Black Bull] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/export_token_holders_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump_1796120965487.csv
+2026-12-01 18:29:29 CST  [ni hao cat] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/export_token_holders_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump_1796120969051.csv
+2026-12-01 18:29:32 CST  [ben] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/dexscreener/dexscreener_ben_2026-12-01_1829.csv
+2026-12-01 18:29:32 CST  [WOULD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/dexscreener/dexscreener_WOULD_2026-12-01_1829.csv
+2026-12-01 18:29:32 CST  [GIGACHAD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/dexscreener/dexscreener_GIGACHAD_2026-12-01_1829.csv
+2026-12-01 18:29:32 CST  [Catecoin] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/dexscreener/dexscreener_Catecoin_2026-12-01_1829.csv
+2026-12-01 18:29:32 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-01_1829.csv
+2026-12-01 18:29:32 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-01_1829.csv
+2026-12-01 18:29:32 CST  ==== done, 0 failed ====
