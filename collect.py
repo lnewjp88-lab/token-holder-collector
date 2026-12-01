@@ -48,6 +48,8 @@ TOKEN_PROGRAMS = {
     "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
     "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
 }
+# Holder CSVs keep the top 1000 by balance. Solana exports already stop at 1000.
+TOP_HOLDERS = 1000
 
 TOKENS = [
     {
@@ -821,10 +823,14 @@ def get_bsc_holders(token: dict, base: Path, state_dir: Path, workers: int) -> d
         write_log(f"  ben: warning, could not update cache file: {exc}")
 
     rows.sort(key=lambda item: (-item[1], item[0]))
+    total = len(rows)
+    shown = rows[:TOP_HOLDERS]
+    if total > len(shown):
+        write_log(f"  ben: holder CSV keeps top {len(shown)} of {total}")
     lines = ['"HolderAddress","Balance","PendingBalanceUpdate"\n']
-    for addr, balance in rows:
+    for addr, balance in shown:
         lines.append(f'"{addr}","{format_units(balance, 18, thousands=True)}","No"\n')
-    return {"text": "".join(lines), "rows": len(rows)}
+    return {"text": "".join(lines), "rows": len(shown)}
 
 
 def solscan_export(mint: str) -> dict:
@@ -958,7 +964,7 @@ def sol_rpc_holders(mint: str, rpc: str, state_dir: Path) -> dict:
         except OSError:
             pass
     order = sorted(range(len(amounts)), key=lambda i: amounts[i])  # ascending, read from the end
-    take = min(1000, len(order))
+    take = min(TOP_HOLDERS, len(order))
     lines = ["Account,Token Account,Quantity,Percentage\n"]
     for k in range(take):
         i = order[len(order) - 1 - k]

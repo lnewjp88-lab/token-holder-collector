@@ -4,7 +4,7 @@
 
 ## 它做什么
 
-- **ben**（BSC `0x3030a6d0b748c02e5543cad9200D715c7Bfb7777`）：从 Transfer 日志里发现持有人。第一次从合约创建区块扫起，之后只扫 `state/` 里记下的区块之后的新块；余额用 Multicall3 按当前链上数据读取。
+- **ben**（BSC `0x3030a6d0b748c02e5543cad9200D715c7Bfb7777`）：从 Transfer 日志里发现持有人。第一次从合约创建区块扫起，之后只扫 `state/` 里记下的区块之后的新块；余额用 Multicall3 按当前链上数据读取。持仓 CSV 只写余额最高的 1000 名。`state/` 仍保存全部当前持有人，下次才能把前 1000 排准。
 - **Solana 代币**（WOULD、GIGACHAD、Catecoin、The Black Bull、ni hao cat）：优先下载 Solscan 持仓导出（前 1000 名）。Solscan 不可用时，改用 Solana 公共 RPC 的 `getProgramAccounts`，写成同样的四列。
 - **DexScreener**：每个代币一份行情快照。
 
