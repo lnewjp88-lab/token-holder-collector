@@ -3391,3 +3391,34 @@
 2026-12-18 12:37:48 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-18_1237.csv
 2026-12-18 12:37:48 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-18_1237.csv
 2026-12-18 12:37:48 CST  ==== done, 1 failed ====
+2026-12-18 16:39:51 CST  ==== fallback run for 2026-12-18_1639 (China time) ====
+2026-12-18 16:39:51 CST    ben: cache has 3428 addresses up to block 140002347
+2026-12-18 16:39:57 CST    ben: publicnode eth_getLogs available from block 129952589 (probed 129902589)
+2026-12-18 16:39:57 CST    ben: scanning blocks 140002348-140034701 (7 x 5000-block requests, 8 workers)
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140002348-140007347 via https://bsc.publicnode.com failed: RPC error from https://bsc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140012348-140017347 via https://bsc.publicnode.com failed: RPC error from https://bsc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140017348-140022347 via https://bsc.publicnode.com failed: RPC error from https://bsc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140007348-140012347 via https://bsc.publicnode.com failed: RPC error from https://bsc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140022348-140027347 via https://bsc.publicnode.com failed: RPC error from https://bsc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140022348-140027347 via https://bsc-rpc.publicnode.com failed: RPC error from https://bsc-rpc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140012348-140017347 via https://bsc-rpc.publicnode.com failed: RPC error from https://bsc-rpc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140002348-140007347 via https://bsc-rpc.publicnode.com failed: RPC error from https://bsc-rpc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140017348-140022347 via https://bsc-rpc.publicnode.com failed: RPC error from https://bsc-rpc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: eth_getLogs 140007348-140012347 via https://bsc-rpc.publicnode.com failed: RPC error from https://bsc-rpc.publicnode.com: {"code":4444,"message":"pruned history unavailable"}
+2026-12-18 16:39:58 CST    ben: progress 7/7 chunks, block 140034701/140034701, addresses=3428, logs=0, eta 0 min
+2026-12-18 16:39:58 CST    ben: scanned blocks 140002348-140034701: 0 transfer events, 0 new addresses, 3428 total (1.0s)
+2026-12-18 16:40:02 CST    ben: balances for 3428 addresses in 3.8s via Multicall3 x500
+2026-12-18 16:40:02 CST    ben: holder CSV keeps top 1000 of 3428
+2026-12-18 16:40:02 CST  [ben] OK  1000 rows via BSC RPC log scan -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/tokenholders-0x3030a6d0_2026-12-18_1639.csv
+2026-12-18 16:40:06 CST  [WOULD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/export_token_holders_J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump_1797583206571.csv
+2026-12-18 16:40:10 CST  [GIGACHAD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/export_token_holders_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9_1797583210197.csv
+2026-12-18 16:40:13 CST  [Catecoin] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/export_token_holders_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump_1797583213935.csv
+2026-12-18 16:40:17 CST  [The Black Bull] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/export_token_holders_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump_1797583217584.csv
+2026-12-18 16:40:21 CST  [ni hao cat] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/export_token_holders_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump_1797583221306.csv
+2026-12-18 16:40:24 CST  [ben] DexScreener FAILED: DexScreener returned no pair
+2026-12-18 16:40:24 CST  [WOULD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/dexscreener/dexscreener_WOULD_2026-12-18_1639.csv
+2026-12-18 16:40:24 CST  [GIGACHAD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/dexscreener/dexscreener_GIGACHAD_2026-12-18_1639.csv
+2026-12-18 16:40:24 CST  [Catecoin] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/dexscreener/dexscreener_Catecoin_2026-12-18_1639.csv
+2026-12-18 16:40:24 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-18_1639.csv
+2026-12-18 16:40:24 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-18_1639.csv
+2026-12-18 16:40:24 CST  ==== done, 1 failed ====
