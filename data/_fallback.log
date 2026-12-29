@@ -5160,3 +5160,70 @@
 2026-12-29 10:44:24 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-29_1043.csv
 2026-12-29 10:44:24 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-29_1043.csv
 2026-12-29 10:44:24 CST  ==== done, 1 failed ====
+2026-12-29 19:57:19 CST  ==== fallback run for 2026-12-29_1957 (China time) ====
+2026-12-29 19:57:20 CST    ben: cache has 3426 addresses up to block 142097988
+2026-12-29 19:57:22 CST    ben: publicnode eth_getLogs available from block 142171727 (probed 142161641)
+2026-12-29 19:57:22 CST    ben: scanning blocks 142097989-142171712 (15 x 5000-block requests, 8 workers)
+2026-12-29 19:57:22 CST    ben: https://bsc.api.pocket.network allows at most 500 blocks per eth_getLogs, splitting
+2026-12-29 19:57:28 CST    ben: eth_getLogs 142117989-142118488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:28 CST    ben: eth_getLogs 142127989-142128488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:30 CST    ben: eth_getLogs 142102989-142103488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:32 CST    ben: eth_getLogs 142148489-142148988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:33 CST    ben: eth_getLogs 142112989-142113488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:33 CST    ben: eth_getLogs 142122989-142123488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:33 CST    ben: eth_getLogs 142137989-142138488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:34 CST    ben: eth_getLogs 142142989-142143488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:49 CST    ben: eth_getLogs 142119989-142120488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:50 CST    ben: eth_getLogs 142128489-142128988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:52 CST    ben: eth_getLogs 142148989-142149488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:52 CST    ben: eth_getLogs 142113489-142113988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:55 CST    ben: eth_getLogs 142144489-142144988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:57 CST    ben: eth_getLogs 142124489-142124988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:57 CST    ben: eth_getLogs 142138989-142139488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:57:58 CST    ben: eth_getLogs 142103989-142104488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:10 CST    ben: eth_getLogs 142144989-142145488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:10 CST    ben: eth_getLogs 142149489-142149988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:13 CST    ben: eth_getLogs 142104489-142104988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:13 CST    ben: eth_getLogs 142114989-142115488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:15 CST    ben: eth_getLogs 142139489-142139988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:15 CST    ben: eth_getLogs 142128989-142129488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:16 CST    ben: eth_getLogs 142122489-142122988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:18 CST    ben: eth_getLogs 142125489-142125988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:58:38 CST    ben: HTTP 429 from https://bsc.api.pocket.network, switching RPC
+2026-12-29 19:59:14 CST    ben: eth_getLogs 142159989-142160488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:59:14 CST    ben: eth_getLogs 142155489-142155988 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:59:14 CST    ben: eth_getLogs 142106989-142107488 via https://bsc.api.pocket.network failed: RPC error from https://bsc.api.pocket.network: {"code":-32602,"message":"invalid argument 0: add 'address' or 'topics' to the log filter, or narrow the block range"}
+2026-12-29 19:59:48 CST    ben: eth_getLogs 142162989-142167988 via https://public-bsc.nownodes.io failed: RPC error from https://public-bsc.nownodes.io: {"code":-32002,"message":"request timed out"}
+2026-12-29 19:59:50 CST    ben: eth_getLogs 142167989-142171712 via https://public-bsc.nownodes.io failed: RPC error from https://public-bsc.nownodes.io: {"code":-32002,"message":"request timed out"}
+2026-12-29 19:59:52 CST    ben: progress 15/15 chunks, block 142171712/142171712, addresses=3426, logs=0, eta 0 min
+2026-12-29 19:59:52 CST    ben: scanned blocks 142097989-142171712: 0 transfer events, 0 new addresses, 3426 total (150.1s)
+2026-12-29 19:59:56 CST    ben: balances for 3426 addresses in 4.6s via Multicall3 x500
+2026-12-29 19:59:56 CST    ben: holder CSV keeps top 1000 of 3426
+2026-12-29 19:59:56 CST  [ben] OK  1000 rows via BSC RPC log scan -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/tokenholders-0x3030a6d0_2026-12-29_1957.csv
+2026-12-29 19:59:59 CST    [WOULD] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:04 CST    [WOULD] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:04 CST  [WOULD] Solscan unavailable, switching to Solana RPC
+2026-12-29 20:00:06 CST  [WOULD] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/export_token_holders_J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump_1798545606103.csv
+2026-12-29 20:00:09 CST    [GIGACHAD] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:14 CST    [GIGACHAD] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:14 CST  [GIGACHAD] Solscan unavailable, switching to Solana RPC
+2026-12-29 20:00:17 CST  [GIGACHAD] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/export_token_holders_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9_1798545617350.csv
+2026-12-29 20:00:20 CST    [Catecoin] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:25 CST    [Catecoin] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:25 CST  [Catecoin] Solscan unavailable, switching to Solana RPC
+2026-12-29 20:00:30 CST  [Catecoin] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/export_token_holders_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump_1798545630919.csv
+2026-12-29 20:00:33 CST    [The Black Bull] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:38 CST    [The Black Bull] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:38 CST  [The Black Bull] Solscan unavailable, switching to Solana RPC
+2026-12-29 20:00:42 CST  [The Black Bull] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/export_token_holders_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump_1798545642566.csv
+2026-12-29 20:00:45 CST    [ni hao cat] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:50 CST    [ni hao cat] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-29 20:00:50 CST  [ni hao cat] Solscan unavailable, switching to Solana RPC
+2026-12-29 20:00:51 CST  [ni hao cat] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/export_token_holders_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump_1798545651794.csv
+2026-12-29 20:00:54 CST  [ben] DexScreener FAILED: DexScreener returned no pair
+2026-12-29 20:00:54 CST  [WOULD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/dexscreener/dexscreener_WOULD_2026-12-29_1957.csv
+2026-12-29 20:00:55 CST  [GIGACHAD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/dexscreener/dexscreener_GIGACHAD_2026-12-29_1957.csv
+2026-12-29 20:00:55 CST  [Catecoin] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/dexscreener/dexscreener_Catecoin_2026-12-29_1957.csv
+2026-12-29 20:00:55 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-29_1957.csv
+2026-12-29 20:00:55 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-29_1957.csv
+2026-12-29 20:00:55 CST  ==== done, 1 failed ====
