@@ -5249,3 +5249,40 @@
 2026-12-30 03:41:28 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-30_0340.csv
 2026-12-30 03:41:28 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-30_0340.csv
 2026-12-30 03:41:28 CST  ==== done, 1 failed ====
+2026-12-30 09:07:59 CST  ==== fallback run for 2026-12-30_0907 (China time) ====
+2026-12-30 09:07:59 CST    ben: cache has 3426 addresses up to block 142233432
+2026-12-30 09:08:02 CST    ben: publicnode eth_getLogs available from block 142277072 (probed 142266980)
+2026-12-30 09:08:02 CST    ben: scanning blocks 142233433-142277057 (9 x 5000-block requests, 8 workers)
+2026-12-30 09:08:03 CST    ben: https://bsc.api.pocket.network allows at most 500 blocks per eth_getLogs, splitting
+2026-12-30 09:08:13 CST    ben: progress 9/9 chunks, block 142277057/142277057, addresses=3426, logs=0, eta 0 min
+2026-12-30 09:08:13 CST    ben: scanned blocks 142233433-142277057: 0 transfer events, 0 new addresses, 3426 total (11.5s)
+2026-12-30 09:08:18 CST    ben: balances for 3426 addresses in 4.2s via Multicall3 x500
+2026-12-30 09:08:18 CST    ben: holder CSV keeps top 1000 of 3426
+2026-12-30 09:08:18 CST  [ben] OK  1000 rows via BSC RPC log scan -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/tokenholders-0x3030a6d0_2026-12-30_0907.csv
+2026-12-30 09:08:21 CST    [WOULD] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-30 09:08:26 CST    [WOULD] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-30 09:08:26 CST  [WOULD] Solscan unavailable, switching to Solana RPC
+2026-12-30 09:08:27 CST  [WOULD] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/export_token_holders_J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump_1798592907079.csv
+2026-12-30 09:08:30 CST    [GIGACHAD] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-30 09:08:35 CST    [GIGACHAD] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-30 09:08:35 CST  [GIGACHAD] Solscan unavailable, switching to Solana RPC
+2026-12-30 09:08:39 CST  [GIGACHAD] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/export_token_holders_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9_1798592919701.csv
+2026-12-30 09:08:42 CST    [Catecoin] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-30 09:08:47 CST    [Catecoin] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-30 09:08:47 CST  [Catecoin] Solscan unavailable, switching to Solana RPC
+2026-12-30 09:08:53 CST  [Catecoin] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/export_token_holders_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump_1798592933365.csv
+2026-12-30 09:08:56 CST    [The Black Bull] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-30 09:09:01 CST    [The Black Bull] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-30 09:09:01 CST  [The Black Bull] Solscan unavailable, switching to Solana RPC
+2026-12-30 09:09:06 CST  [The Black Bull] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/export_token_holders_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump_1798592946163.csv
+2026-12-30 09:09:09 CST    [ni hao cat] Solscan export: attempt 1/2 failed: Solscan: HTTP 403
+2026-12-30 09:09:14 CST    [ni hao cat] Solscan export: attempt 2/2 failed: Solscan: HTTP 403
+2026-12-30 09:09:14 CST  [ni hao cat] Solscan unavailable, switching to Solana RPC
+2026-12-30 09:09:15 CST  [ni hao cat] OK  1000 rows via Solana RPC https://api.mainnet-beta.solana.com -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/export_token_holders_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump_1798592955495.csv
+2026-12-30 09:09:18 CST  [ben] DexScreener FAILED: DexScreener returned no pair
+2026-12-30 09:09:18 CST  [WOULD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/dexscreener/dexscreener_WOULD_2026-12-30_0907.csv
+2026-12-30 09:09:18 CST  [GIGACHAD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/dexscreener/dexscreener_GIGACHAD_2026-12-30_0907.csv
+2026-12-30 09:09:18 CST  [Catecoin] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/dexscreener/dexscreener_Catecoin_2026-12-30_0907.csv
+2026-12-30 09:09:18 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-30_0907.csv
+2026-12-30 09:09:18 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-30_0907.csv
+2026-12-30 09:09:18 CST  ==== done, 1 failed ====
