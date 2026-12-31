@@ -5385,3 +5385,33 @@
 2026-12-31 08:51:23 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-31_0850.csv
 2026-12-31 08:51:23 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-31_0850.csv
 2026-12-31 08:51:23 CST  ==== done, 1 failed ====
+2026-12-31 19:52:01 CST  ==== fallback run for 2026-12-31_1952 (China time) ====
+2026-12-31 19:52:01 CST    ben: cache has 3426 addresses up to block 142466635
+2026-12-31 19:52:02 CST    ben: publicnode eth_getLogs available from block 142554748 (probed 142544645)
+2026-12-31 19:52:02 CST    ben: scanning blocks 142466636-142554733 (18 x 5000-block requests, 8 workers)
+2026-12-31 19:52:03 CST    ben: https://bsc.api.pocket.network allows at most 2000 blocks per eth_getLogs, splitting
+2026-12-31 19:52:05 CST    ben: HTTP 429 from https://bsc.api.pocket.network, switching RPC
+2026-12-31 19:53:05 CST    ben: eth_getLogs 142551636-142553635 via https://public-bsc.nownodes.io failed: RPC error from https://public-bsc.nownodes.io: {"code":-32002,"message":"request timed out"}
+2026-12-31 19:53:05 CST    ben: eth_getLogs 142543636-142545635 via https://public-bsc.nownodes.io failed: RPC error from https://public-bsc.nownodes.io: {"code":-32002,"message":"request timed out"}
+2026-12-31 19:53:05 CST    ben: eth_getLogs 142543636-142545635 via https://bsc.publicnode.com failed: HTTP 403 from https://bsc.publicnode.com: {"jsonrpc":"2.0","error":{"code":-32602,"message":"Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode"},"id":1}
+
+2026-12-31 19:53:05 CST    ben: eth_getLogs 142546636-142548635 via https://public-bsc.nownodes.io failed: RPC error from https://public-bsc.nownodes.io: {"code":-32002,"message":"request timed out"}
+2026-12-31 19:53:05 CST    ben: eth_getLogs 142543636-142545635 via https://bsc-rpc.publicnode.com failed: HTTP 403 from https://bsc-rpc.publicnode.com: {"jsonrpc":"2.0","error":{"code":-32602,"message":"Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode"},"id":1}
+
+2026-12-31 19:53:07 CST    ben: progress 18/18 chunks, block 142554733/142554733, addresses=3426, logs=0, eta 0 min
+2026-12-31 19:53:07 CST    ben: scanned blocks 142466636-142554733: 0 transfer events, 0 new addresses, 3426 total (64.4s)
+2026-12-31 19:53:11 CST    ben: balances for 3426 addresses in 4.1s via Multicall3 x500
+2026-12-31 19:53:11 CST    ben: holder CSV keeps top 1000 of 3426
+2026-12-31 19:53:11 CST  [ben] OK  1000 rows via BSC RPC log scan -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/tokenholders-0x3030a6d0_2026-12-31_1952.csv
+2026-12-31 19:53:15 CST  [WOULD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/export_token_holders_J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump_1798717995304.csv
+2026-12-31 19:53:18 CST  [GIGACHAD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/export_token_holders_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9_1798717998942.csv
+2026-12-31 19:53:22 CST  [Catecoin] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/export_token_holders_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump_1798718002652.csv
+2026-12-31 19:53:26 CST  [The Black Bull] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/export_token_holders_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump_1798718006341.csv
+2026-12-31 19:53:30 CST  [ni hao cat] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/export_token_holders_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump_1798718010219.csv
+2026-12-31 19:53:33 CST  [ben] DexScreener FAILED: DexScreener returned no pair
+2026-12-31 19:53:33 CST  [WOULD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/dexscreener/dexscreener_WOULD_2026-12-31_1952.csv
+2026-12-31 19:53:33 CST  [GIGACHAD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/dexscreener/dexscreener_GIGACHAD_2026-12-31_1952.csv
+2026-12-31 19:53:33 CST  [Catecoin] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/dexscreener/dexscreener_Catecoin_2026-12-31_1952.csv
+2026-12-31 19:53:33 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-31_1952.csv
+2026-12-31 19:53:33 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-31_1952.csv
+2026-12-31 19:53:33 CST  ==== done, 1 failed ====
