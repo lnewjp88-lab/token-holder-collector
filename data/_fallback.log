@@ -5415,3 +5415,27 @@
 2026-12-31 19:53:33 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2026-12-31_1952.csv
 2026-12-31 19:53:33 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2026-12-31_1952.csv
 2026-12-31 19:53:33 CST  ==== done, 1 failed ====
+2027-01-01 03:25:40 CST  ==== fallback run for 2027-01-01_0325 (China time) ====
+2027-01-01 03:25:40 CST    ben: cache has 3426 addresses up to block 142554733
+2027-01-01 03:25:43 CST    ben: publicnode eth_getLogs available from block 142615202 (probed 142605094)
+2027-01-01 03:25:43 CST    ben: scanning blocks 142554734-142615187 (13 x 5000-block requests, 8 workers)
+2027-01-01 03:25:43 CST    ben: https://bsc.api.pocket.network allows at most 500 blocks per eth_getLogs, splitting
+2027-01-01 03:25:44 CST    ben: https://bsc.api.pocket.network allows at most 2000 blocks per eth_getLogs, splitting
+2027-01-01 03:25:46 CST    ben: HTTP 429 from https://bsc.api.pocket.network, switching RPC
+2027-01-01 03:26:03 CST    ben: progress 13/13 chunks, block 142615187/142615187, addresses=3426, logs=4, eta 0 min
+2027-01-01 03:26:03 CST    ben: scanned blocks 142554734-142615187: 4 transfer events, 0 new addresses, 3426 total (20.0s)
+2027-01-01 03:26:07 CST    ben: balances for 3426 addresses in 4.2s via Multicall3 x500
+2027-01-01 03:26:07 CST    ben: holder CSV keeps top 1000 of 3424
+2027-01-01 03:26:07 CST  [ben] OK  1000 rows via BSC RPC log scan -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/tokenholders-0x3030a6d0_2027-01-01_0325.csv
+2027-01-01 03:26:11 CST  [WOULD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/export_token_holders_J1Wpmugrooj1yMyQKrdZ2vwRXG5rhfx3vTnYE39gpump_1798745171384.csv
+2027-01-01 03:26:15 CST  [GIGACHAD] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/export_token_holders_63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9_1798745175151.csv
+2027-01-01 03:26:18 CST  [Catecoin] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/export_token_holders_Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump_1798745178935.csv
+2027-01-01 03:26:22 CST  [The Black Bull] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/export_token_holders_9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump_1798745182851.csv
+2027-01-01 03:26:26 CST  [ni hao cat] OK  1000 rows via Solscan export -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/export_token_holders_4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump_1798745186817.csv
+2027-01-01 03:26:29 CST  [ben] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ben/dexscreener/dexscreener_ben_2027-01-01_0325.csv
+2027-01-01 03:26:30 CST  [WOULD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/WOULD/dexscreener/dexscreener_WOULD_2027-01-01_0325.csv
+2027-01-01 03:26:30 CST  [GIGACHAD] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/GIGACHAD/dexscreener/dexscreener_GIGACHAD_2027-01-01_0325.csv
+2027-01-01 03:26:30 CST  [Catecoin] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/Catecoin/dexscreener/dexscreener_Catecoin_2027-01-01_0325.csv
+2027-01-01 03:26:30 CST  [The Black Bull] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/The Black Bull/dexscreener/dexscreener_The_Black_Bull_2027-01-01_0325.csv
+2027-01-01 03:26:30 CST  [ni hao cat] DexScreener OK -> /home/runner/work/token-holder-collector/token-holder-collector/data/ni hao cat/dexscreener/dexscreener_ni_hao_cat_2027-01-01_0325.csv
+2027-01-01 03:26:30 CST  ==== done, 0 failed ====
